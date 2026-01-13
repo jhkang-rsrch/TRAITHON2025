@@ -119,6 +119,7 @@ wandb/
 *.pt
 *.pth
 *.ckpt
+models/
 
 # Data files (if not tracked)
 data/*.json
